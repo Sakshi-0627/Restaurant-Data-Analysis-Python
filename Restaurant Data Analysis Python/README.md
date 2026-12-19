@@ -25,8 +25,6 @@ This project analyses a restaurant dataset containing **9,551 records and 21 col
 Restaurant-Data-Analysis-Python/
 ├── data/
 │   └── restaurant_data.csv
-├── images/
-│   └── .gitkeep
 ├── notebooks/
 │   ├── Restaurant_Analysis_Level_1.ipynb
 │   └── Restaurant_Analysis_Level_2.ipynb
